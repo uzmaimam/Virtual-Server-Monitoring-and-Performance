@@ -1,0 +1,35 @@
+============================================================
+  NeoStats Pipeline – Run Summary
+  Generated : 2026-03-13 18:14:46
+============================================================
+  Total records processed : 200
+  Date range              : 2025-01-15 → 2025-03-15
+
+── Server Health ─────────────────────────────────────────
+   Critical    :  152  (76.0%)
+   Warning     :   44  (22.0%)
+   Healthy     :    4  (2.0%)
+
+── Resource Averages ──────────────────────────────────────
+   CPU Utilization   : 57.3%  (max 99.3%)
+   Memory Usage      : 60.1%  (max 99.9%)
+   Disk I/O          : 55.2%  (max 99.7%)
+   Availability      : 85.88%
+   SLA Compliance    : 5.5% of servers meeting 95% SLA
+
+── By Cloud Region ────────────────────────────────────────
+   ap-northeast-1      : CPU 60.0%  Mem 56.7%  Avail 86.2%
+   ap-southeast-2      : CPU 51.6%  Mem 50.7%  Avail 86.2%
+   eu-central-1        : CPU 54.4%  Mem 60.6%  Avail 86.1%
+   eu-west-2           : CPU 62.5%  Mem 65.3%  Avail 86.6%
+   us-east-1           : CPU 57.0%  Mem 66.3%  Avail 84.3%
+
+── By OS Type ─────────────────────────────────────────────
+Health_Status             Critical  Healthy  Warning
+OS_Type                                             
+CentOS 8                        35        1        7
+Red Hat Enterprise Linux        33        0       13
+Ubuntu 20.04                    32        1        8
+Windows Server 2019             25        2        8
+Windows Server 2022             27        0        8
+============================================================
